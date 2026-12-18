@@ -1,223 +1,232 @@
 <!DOCTYPE html>
-<html lang="en-us">
-  <head>
+<html lang="en-US">
+
+<head>
+	<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LYQG7VTZNC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LYQG7VTZNC');
+</script>
     <meta charset="utf-8">
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity Web Player | Escape Road 2</title>
-	<style>
-		html {
-			box-sizing: border-box
-		}
-		*,
-		*:before,
-		*:after {
-			box-sizing: inherit
-		}
-		html,
-		body {
-			height: 100%;
-			overflow-y: hidden
-		}
-		canvas {
-			display: block
-		}
-		body {
-			margin: 0;
-			padding: 0
-		}
-		#unity-container {
-			width: 100%;
-			height: 100%
-		}
-		#unity-canvas {
-			width: 100%;
-			height: 100%;
-			background: #231f20
-		}
-		#loading-cover {
-			position: absolute;
-			top: 0;
-			left: 0;
-			width: 100%;
-			height: 100%;
-			display: flex;
-			justify-content: center;
-			align-items: center
-		}
-		#unity-loading-bar {
-			flex: 1 1 auto;
-			display: flex;
-			flex-direction: column;
-			justify-content: center;
-			align-items: center
-		}
-		#unity-logo {
-			text-align: center
-		}
-		#unity-logo img {
-			max-width: 100%
-		}
-		#unity-progress-bar-empty {
-			width: 80%;
-			height: 24px;
-			margin: 10px 20px 20px 10px;
-			text-align: left;
-			border: 1px solid #fff;
-			padding: 2px
-		}
-		#unity-progress-bar-full {
-			width: 0%;
-			height: 100%;
-			background: #fff
-		}
-		.light #unity-progress-bar-empty {
-			border-color: #000
-		}
-		.light #unity-progress-bar-full {
-			background: #000
-		}
-		#unity-fullscreen-button {
-			position: absolute;
-			right: 10px;
-			bottom: 10px;
-			width: 38px;
-			height: 38px;
-			background: url(fullscreen-button.png) no-repeat center;
-			background-size: contain
-		}
-		.spinner,
-		.spinner:after {
-			border-radius: 50%;
-			width: 5em;
-			height: 5em
-		}
-		.spinner {
-			margin: 10px;
-			font-size: 10px;
-			position: relative;
-			text-indent: -9999em;
-			border-top: 1.1em solid rgba(255, 255, 255, .2);
-			border-right: 1.1em solid rgba(255, 255, 255, .2);
-			border-bottom: 1.1em solid rgba(255, 255, 255, .2);
-			border-left: 1.1em solid #fff;
-			transform: translateZ(0);
-			animation: spinner-spin 1.1s infinite linear
-		}
-		.az {
-			position: absolute;
-			left: 0;
-			top: 0;
-			width: 100%;
-			height: 100%;
-			object-fit: cover;
-			display: flex;
-			flex-direction: column;
-			align-items: center;
-			justify-content: center;
-			background-position: center;
-			background-repeat: no-repeat;
-			background-size: cover;
-			opacity: 0
-		}
-		@keyframes spinner-spin {
-			0% {
-				transform: rotate(0deg)
-			}
-			100% {
-				transform: rotate(360deg)
-			}
-		}
-		#button {
-			display: none;
-		}
-		.imgb_vis {
-			animation: imgb-animation 7s linear;
-		}
-		@keyframes imgb-animation {
-			10% {
-				transform: translateX(0);
-			}
-			20% {
-				transform: translateX(100px);
-			}
-			90% {
-				transform: translateX(100px);
-			}
-			100% {
-				transform: translateX(0);
-			}
-		}
-	</style>
-  </head>
-  <body>
-    <div id="unity-container">
-      <canvas id="unity-canvas" width=960 height=540 tabindex="-1"></canvas>
-      <div id="unity-loading-bar">
-        <div id="unity-logo"></div>
-        <div id="unity-progress-bar-empty">
-          <div id="unity-progress-bar-full"></div>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <meta http-equiv="content-language" content="en">
+    <meta name="external" content="true">
+    <meta name="distribution" content="Global">
+    <meta http-equiv="audience" content="General">
+    <link rel="icon" href="rs/imgs/escape-road-2.jpg">
+    <title>Escape Road City 2 - Escape Road 2</title>
+    <meta name="keywords" content="escape road city 2">
+    <meta name="news_keywords" content="escape road city 2">
+    <meta name="description" content="Escape Road City 2, the thrilling sequel to the Escape Road series, ramps up the excitement with high-speed car chases and dynamic escape mechanics. Released by AZGames, this action-packed game casts you as a bold getaway driver fresh from a bank heist, racing through a bustling 3D city to outrun relentless police forces.">
+    <link rel="stylesheet" type="text/css" href="rs/css/all.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+	</head>
+
+<body><!--MENU-->
+<header id="header">
+    <div class="container">
+        <div class="row">
+            <div class="p-r d-flex sp al header-bar">
+                <div class="bar-logo">
+                    <a class="logo-text" href="/">Escape Road 2</a>
+                </div>
+                <nav class="navigation">
+                    <ul>
+                                                    <li>
+                                <a class="menu-link" href="/escape-road">
+                                    <span class="text-menu-link">Escape Road</span>
+                                </a>
+                            </li>
+                                                    <li>
+                                <a class="menu-link" href="/escape-road-city-2">
+                                    <span class="text-menu-link">Escape Road City 2</span>
+                                </a>
+                            </li>
+                                            </ul>
+                </nav>
+                <div class="center-box merge_icon icon-menu-mobile">
+                    <svg fill="#555" height="24" viewBox="0 -21 384 384" width="24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="m362.667969 0h-341.335938c-11.753906 0-21.332031 9.578125-21.332031 21.332031v42.667969c0 11.753906 9.578125 21.332031 21.332031 21.332031h341.335938c11.753906 0 21.332031-9.578125 21.332031-21.332031v-42.667969c0-11.753906-9.578125-21.332031-21.332031-21.332031zm0 0">
+                        </path>
+                        <path d="m362.667969 128h-341.335938c-11.753906 0-21.332031 9.578125-21.332031 21.332031v42.667969c0 11.753906 9.578125 21.332031 21.332031 21.332031h341.335938c11.753906 0 21.332031-9.578125 21.332031-21.332031v-42.667969c0-11.753906-9.578125-21.332031-21.332031-21.332031zm0 0">
+                        </path>
+                        <path d="m362.667969 256h-341.335938c-11.753906 0-21.332031 9.578125-21.332031 21.332031v42.667969c0 11.753906 9.578125 21.332031 21.332031 21.332031h341.335938c11.753906 0 21.332031-9.578125 21.332031-21.332031v-42.667969c0-11.753906-9.578125-21.332031-21.332031-21.332031zm0 0">
+                        </path>
+                    </svg>
+                </div>
+            </div>
         </div>
-      </div>
-      <div id="unity-warning"> </div>
     </div>
-    <script>
+</header>
+<!--END MENU-->
+<!--Mobil MENU-->
+<div class="mobile-dropdown" id="mobile-dropdown">
+    <div class="row">
+        <nav class="nav-mobile-controler">
+            <ul>
+                                    <li>
+                        <a class="menu-link-mobile" href="/escape-road">
+                            <span class="text-menu-link">Escape Road</span>
+                        </a>
+                    </li>
+                                    <li>
+                        <a class="menu-link-mobile" href="/escape-road-city-2">
+                            <span class="text-menu-link">Escape Road City 2</span>
+                        </a>
+                    </li>
+                            </ul>
+        </nav>
+    </div>
+</div>
+<!--END Mobile menu--><!--GAME PLAY-->
+<div id="game-page" class="main">
+    <div class="container">
 
-      var container = document.querySelector("#unity-container");
-      var canvas = document.querySelector("#unity-canvas");
-      var loadingBar = document.querySelector("#unity-loading-bar");
-      var progressBarFull = document.querySelector("#unity-progress-bar-full");
-      var warningBanner = document.querySelector("#unity-warning");
+        <div class="row">
+            <div class="frame-box-game">
+                <iframe title="Escape Road City 2" id="iframehtml5" class="d-block" width="100%" height="600px" target="_parent" src="https://game.azgame.io/escape-road-city-2/" frameborder="0" border="0" scrolling="no" allowfullscreen=""></iframe>
+                <div class="header-game">
+                    <div class="box-header">
+                        <h1>Escape Road City 2</h1>
+                        <div class="header-game-extend">
+                            <span class="us-expand" id="half-expand" onclick="theaterMode()">
+                                <svg class="scale-anim" width="24" height="24" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--gis" preserveAspectRatio="xMidYMid meet">
+                                    <path d="M8.5 22.5A3.5 3.5 0 0 0 5 26v48a3.5 3.5 0 0 0 3.5 3.5h83A3.5 3.5 0 0 0 95 74V26a3.5 3.5 0 0 0-3.5-3.5h-83zm3.5 7h76v41H12v-41z">
+                                    </path>
+                                </svg>
+                            </span>
+                            <span class="expand-btn" id="expand">
+                                <svg class="scale-anim" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3,15 L3.11662113,15.0067277 C3.57570299,15.0600494 3.93995063,15.424297 3.99327227,15.8833789 L4,16 L4,20 L8,20 L8.11662113,20.0067277 C8.61395981,20.0644928 9,20.4871642 9,21 C9,21.5128358 8.61395981,21.9355072 8.11662113,21.9932723 L8,22 L3,22 L2.88337887,21.9932723 C2.42429701,21.9399506 2.06004937,21.575703 2.00672773,21.1166211 L2,21 L2,16 L2.00672773,15.8833789 C2.06004937,15.424297 2.42429701,15.0600494 2.88337887,15.0067277 L3,15 Z M21,15 C21.5128358,15 21.9355072,15.3860402 21.9932723,15.8833789 L22,16 L22,21 C22,21.5128358 21.6139598,21.9355072 21.1166211,21.9932723 L21,22 L16,22 C15.4477153,22 15,21.5522847 15,21 C15,20.4871642 15.3860402,20.0644928 15.8833789,20.0067277 L16,20 L20,20 L20,16 C20,15.4871642 20.3860402,15.0644928 20.8833789,15.0067277 L21,15 Z M8,2 C8.55228475,2 9,2.44771525 9,3 C9,3.51283584 8.61395981,3.93550716 8.11662113,3.99327227 L8,4 L4,4 L4,8 C4,8.51283584 3.61395981,8.93550716 3.11662113,8.99327227 L3,9 C2.48716416,9 2.06449284,8.61395981 2.00672773,8.11662113 L2,8 L2,3 C2,2.48716416 2.38604019,2.06449284 2.88337887,2.00672773 L3,2 L8,2 Z M21,2 L21.1166211,2.00672773 C21.575703,2.06004937 21.9399506,2.42429701 21.9932723,2.88337887 L22,3 L22,8 L21.9932723,8.11662113 C21.9399506,8.57570299 21.575703,8.93995063 21.1166211,8.99327227 L21,9 L20.8833789,8.99327227 C20.424297,8.93995063 20.0600494,8.57570299 20.0067277,8.11662113 L20,8 L20,4 L16,4 L15.8833789,3.99327227 C15.3860402,3.93550716 15,3.51283584 15,3 C15,2.48716416 15.3860402,2.06449284 15.8833789,2.00672773 L16,2 L21,2 Z" />
+                                </svg>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <span class="exit-fullscreen hidden" id="_exit_full_screen">
+                    <svg fill="#fff" width="24" height="24" version="1.1" id="Capa_1" x="0px" y="0px" viewBox="0 0 512.001 512.001" style="enable-background: new 0 0 512.001 512.001;">
+                        <g>
+                            <g>
+                                <path d="M284.286,256.002L506.143,34.144c7.811-7.811,7.811-20.475,0-28.285c-7.811-7.81-20.475-7.811-28.285,0L256,227.717 L34.143,5.859c-7.811-7.811-20.475-7.811-28.285,0c-7.81,7.811-7.811,20.475,0,28.285l221.857,221.857L5.858,477.859 c-7.811,7.811-7.811,20.475,0,28.285c3.905,3.905,9.024,5.857,14.143,5.857c5.119,0,10.237-1.952,14.143-5.857L256,284.287 l221.857,221.857c3.905,3.905,9.024,5.857,14.143,5.857s10.237-1.952,14.143-5.857c7.811-7.811,7.811-20.475,0-28.285 L284.286,256.002z">
+                                </path>
+                            </g>
+                        </g>
+                    </svg>
+                </span>
+            </div>
+        </div>
+        <br />
 
-      // Shows a temporary message banner/ribbon for a few seconds, or
-      // a permanent error message on top of the canvas if type=='error'.
-      // If type=='warning', a yellow highlight color is used.
-      // Modify or remove this function to customize the visually presented
-      // way that non-critical warnings and error messages are presented to the
-      // user.
-      function unityShowBanner(msg, type) {
-      }
+        <div class="row">
+            <div class="uk-grid-clayover">
+                                    <div class="uk-grid-game">
+						<a class="uk-game-link" href="/snow-rider">
+                            <div class="uk-wrap-image">
+                                <img width="95" height="95" src="rs/imgs/snow-rider.jpg" title="Snow Rider" alt="Snow Rider" />
+                                <span class="text-overflow uk-game-title">Snow Rider</span>
+                                                                    <span class="sticker hot"></span>
+                                                            </div>
+                        </a>
+                    </div>
+                                    <div class="uk-grid-game">
+						<a class="uk-game-link" href="/drive-mad">
+                            <div class="uk-wrap-image">
+                                <img width="95" height="95" src="rs/imgs/drive-mad.png" title="Drive Mad" alt="Drive Mad" />
+                                <span class="text-overflow uk-game-title">Drive Mad</span>
+                                                            </div>
+                        </a>
+                    </div>
+                                    <div class="uk-grid-game">
+						<a class="uk-game-link" href="/snow-road-3d">
+                            <div class="uk-wrap-image">
+                                <img width="95" height="95" src="rs/imgs/snow-road-3d1.png" title="Snow Road 3D" alt="Snow Road 3D" />
+                                <span class="text-overflow uk-game-title">Snow Road 3D</span>
+                                                                    <span class="sticker hot"></span>
+                                                            </div>
+                        </a>
+                    </div>
+                                    <div class="uk-grid-game">
+						<a class="uk-game-link" href="/escape-road">
+                            <div class="uk-wrap-image">
+                                <img width="95" height="95" src="rs/imgs/escape-road.jpg" title="Escape Road" alt="Escape Road" />
+                                <span class="text-overflow uk-game-title">Escape Road</span>
+                                                            </div>
+                        </a>
+                    </div>
+                            </div>
+        </div>
 
-		var loaderUrl = "https://cdn.jsdelivr.net/gh/genizy/google-class@main/escaperoad2/random3.js";
-		const config = {
-			dataUrl: "https://cdn.jsdelivr.net/gh/lonya-k/aws@8e4931429a9c08b542c8def752b11a412dfef6b2/eks_cicd/csrd.js",
-			frameworkUrl: "https://cdn.jsdelivr.net/gh/genizy/google-class@3b96af8847aa44f44774e663a9e99b9ca235da7f/escaperoad2/random1.js",
-			codeUrl: "https://cdn.jsdelivr.net/gh/lonya-k/aws@8e4931429a9c08b542c8def752b11a412dfef6b2/eks_cicd/csrw.js",
-			streamingAssetsUrl: "https://cdn.jsdelivr.net/gh/lonya-k/aws@193add90970804b994d7c2cb1159bf825810a8be/eks_cicd",
-			companyName: "1games.io",
-			productName: "Escape Road",
-			productVersion: "2.0",
-		};
+        <br />
+        <div class="uk-p10">
+            <div class="row">
+                <div class="frame-box-game">
+                    <div class="text-area">
+                        <div class="d-flex us-game-info">
+                            <div class="bread-crumb">
+                                <div class="overwrite-breadcumb">
+                                    <div class="d-flex al sp bread-crumb-list">
+                                        <div class="d-flex al sp">
+                                            <a class="bread-crumb-item" href="/">Home</a>
+                                            <span class="bread-crumb-item bread-after">Escape Road City 2</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text-area--content">
+                            <h2>About Escape Road City 2</h2><p><strong>Escape Road City 2</strong>, the thrilling sequel to the <strong>Escape Road series</strong>, ramps up the excitement with high-speed car chases and dynamic escape mechanics. Released by <strong>AZGames</strong>, this action-packed game casts you as a bold getaway driver fresh from a bank heist, racing through a bustling 3D city to outrun relentless police forces. With enhanced features, stunning visuals, and diverse escape options, it delivers an adrenaline-fueled experience for players of all skill levels.</p>
+<h2>Gameplay and Objective</h2>
+<p>In <strong>Escape Road City 2</strong>, your mission is to evade capture for as long as possible while navigating a chaotic urban landscape filled with busy streets, rivers, rooftops, and highways. As a fugitive, you must outmaneuver aggressive police, dodge obstacles like traffic and roadblocks, and make split-second decisions to stay free. The game ends if you&rsquo;re caught, lose all health, or run out of escape routes. The longer you survive, the higher your score and the better your chances of climbing the leaderboard.</p>
+<h3>Key Features</h3>
+<p><strong>Vibrant 3D City</strong>: Immerse yourself in a detailed open-world city with stunning graphics, complete with roaring engines and realistic sound effects like police sirens and screeching tires, creating a cinematic chase atmosphere.</p>
+<p><strong>Diverse Escape Mechanics</strong>: Beyond driving, you can jump out of your vehicle to sprint on foot, swim across rivers to escape, or deploy a parachute to glide away from danger when airborne. These options add strategic depth to your getaway.</p>
+<p><strong>Variety of Vehicles</strong>: Unlock over 90 unique vehicles, from fast sports cars to rugged trucks, each with distinct handling and abilities to enhance your escape.</p>
+<p><strong>Power-Ups and Rewards</strong>: Collect money and power-ups scattered across the map to boost your vehicle&rsquo;s performance or gain temporary advantages, helping you stay one step ahead of the police.</p>
+<p><strong>Challenging Pursuers</strong>: Face smarter, more aggressive police forces, including cars, helicopters, and even new enemies like gunmen, making every chase intense and unpredictable.</p>
+<h2>How to Play Escape Road City 2</h2>
+<p>Your adventure begins the moment you hit the gas after a heist, with police hot on your tail. Steer through crowded streets, weaving past obstacles and using the city&rsquo;s layout&mdash;alleys, shortcuts, and buildings&mdash;to your advantage. If your car is damaged or cornered, you can leap out to run, swim through water, or hijack another vehicle to keep the chase alive. For airborne escapes, activate a parachute to glide to safety. Collect cash and power-ups along the way to unlock better cars and gain temporary boosts. The key is to stay alert, adapt quickly, and use every tool at your disposal to prolong your escape.</p>
+<h3>Controls</h3>
+<ul>
+<li><em>Steer/Move: Arrow Keys or WASD</em></li>
+<li><em>Accelerate: W or Up Arrow</em></li>
+<li><em>Brake/Reverse: S or Down Arrow</em></li>
+<li><em>Exit/Enter Vehicle or Parachute: Spacebar</em></li>
+<li><em>Use Power-Ups/Interact: F</em></li>
+<li><em>Boost: Hold Shift</em></li>
+<li><em>Reset: R</em></li>
+<li><em>Sharp Turns: Combine W with A/D for tight maneuvers</em></li>
+<li><em>Dodge Traps: Time Spacebar jumps carefully</em></li>
+<li><em>Avoid Police: Monitor the mini-map to anticipate pursuit</em></li>
+</ul>
+<h3>Tips for Success</h3>
+<ul>
+<li><strong>Drive Smoothly</strong>: Avoid sudden movements to maintain control and dodge obstacles efficiently.</li>
+<li><strong>Master Sharp Turns</strong>: Practice combining acceleration and steering for tight corners and narrow alleys.</li>
+<li><strong>Prioritize Survival</strong>: While collecting cash is important for unlocking vehicles, focus on staying alive to maximize your score.</li>
+<li><strong>Use the Environment</strong>: Take advantage of shortcuts, alleys, and terrain to shake off police or make them crash.</li>
+<li><strong>Stay Flexible</strong>: Be ready to jump out, swim, or parachute when your car is compromised to keep the chase going.</li>
+</ul>
+<h2>Conclusion</h2>
+<p><strong>Escape Road City 2</strong> delivers a heart-pounding, action-packed experience with its blend of high-speed driving, creative escape mechanics, and a dynamic city environment. Whether you&rsquo;re weaving through traffic, swimming across rivers, or gliding with a parachute, this game keeps you on edge with every chase. Perfect for both casual players and thrill-seekers, it&rsquo;s an addictive, easy-to-play adventure that challenges you to become the ultimate getaway driver.</p>                                                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-      // By default Unity keeps WebGL canvas render target size matched with
-      // the DOM size of the canvas element (scaled by window.devicePixelRatio)
-      // Set this to false if you want to decouple this synchronization from
-      // happening inside the engine, and you would instead like to size up
-      // the canvas DOM size and WebGL render target sizes yourself.
-      // config.matchWebGLToCanvasSize = false;
+</div>
 
-      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
-        // Mobile device style: fill the whole browser client area with the game canvas:
-        var meta = document.createElement('meta');
-        meta.name = 'viewport';
-        meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes';
-        document.getElementsByTagName('head')[0].appendChild(meta);
-      }
+<!--END GAME PLAY--><footer>
+    <script src="rs/js/jquery-3.4.1.min.js"></script>
+    <script src="rs/js/footer.js"></script>
+</footer>
+</body>
 
-
-      loadingBar.style.display = "block";
-
-      var script = document.createElement("script");
-      script.src = loaderUrl;
-      script.onload = () => {
-        createUnityInstance(canvas, config, (progress) => {
-          progressBarFull.style.width = 100 * progress + "%";
-        }).then((unityInstance) => {
-          loadingBar.style.display = "none";
-		  loadingText.remove();
-        }).catch((message) => {
-        });
-      };
-	  document.body.appendChild(script);
-    </script>
-  </body>
 </html>
